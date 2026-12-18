@@ -74,6 +74,16 @@ does not reduce tokens, nested workflow responses, invalid workflow responses,
 and missing configuration. They use mocked webhook responses and require no
 network access.
 
+Latest evaluation run: **5 passed, 0 failed**.
+
+| Evaluation | Result |
+| --- | --- |
+| Token savings and reduction percentage | PASS |
+| Preserve original when token count does not shrink | PASS |
+| Nested workflow response and shared-secret header | PASS |
+| Reject invalid workflow response | PASS |
+| Missing webhook configuration | PASS |
+
 `test_benchmark.py` is an optional live benchmark that sends sample prompts to
 the running local API. Start the app first, then run:
 
